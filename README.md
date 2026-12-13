@@ -1,6 +1,6 @@
 # Mario in RARS (RISC-V Simulator)
 
-<img width="1918" height="1022" alt="image" src="https://github.com/user-attachments/assets/f3e1a055-5cf2-4881-ac55-9fbfd2230867" />
+<img width="1920" height="1048" alt="image" src="https://github.com/user-attachments/assets/b690e019-3359-4c73-a602-e31f5c5c8e26" />
 
 A small game screen that can run on RARS that emulates a tiny portion of the original super mario bros. NES game (to an extent)
 
